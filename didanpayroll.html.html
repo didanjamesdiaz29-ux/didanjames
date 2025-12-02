@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Calculator</title>
+    <style>
+
+body {
+font-family:Arial, sans-serif;
+background-color:#f0f8ff;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+
+}
+
+.calculator {
+background-color:#ffffff;
+padding:20px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+text-align:center;
+width:280px;
+
+}
+
+label {
+ font-weight:bold;
+ display:block;
+ margin-top: 10px;
+ color:#333;
+ text-align:left;
+
+}
+
+input {
+ width:90%;
+ padding:8px;
+ margin:6px 0;
+ font-size:16px;
+ border:1px solid #ccc;
+ border-radius:6px;
+
+}
+
+button {
+ background-color:#55ED92;
+ color:white;
+ border:none;
+ padding: 10px 15px;
+ margin:5px;
+ font-size:18px;
+ border-radius:6px;
+ cursor:pointer;
+
+}
+
+button:hover {
+ background-color:#55ED92;
+
+}
+
+h2 {
+ color:#333;
+ margin-top:15px;
+
+}
+
+.container {
+  width:80%;
+  padding:20px;
+  text-align:left;
+  border:0px solid #333;
+  margin:5px;
+  border-radius:10px;
+  cursor:pointer;
+  background-color: #f0f8ff;
+
+
+}
+
+.header {
+  background:linear-gradient(135deg, #F3F2EC,#DCDCDC);
+  color:#333;
+  padding:5rem 0;
+  text-align:center;
+  width:110%;
+  font-size:50px;
+  border-radius:20px;
+}
+
+body{
+  background:linear-gradient(135deg, #DCDCDC ,#DCDCDC );
+  color:#333;
+}
+
+button:hover {
+  background-color:#ccc;
+}
+
+
+
+
+
+</style>
+
+</head>
+<body>
+  <div class="header">
+    <h2>BASIC WEB PAYROLL</h2>
+    <h6>WELCOME TO PAYROLL</h6>
+  </div>
+
+
+
+
+
+
+
+  <div class="container">
+    <h1>Payroll</h1>
+
+    <label for="user">User Name:</label>
+    <input type="Text" id="user1" placeholder="Your Name">
+
+     <label for="com">Company:</label>
+    <input type="Text" id="com1" placeholder="Name of Company">
+
+    <label for="pos">Position:</label>
+    <input type="Text" id="pos1" placeholder="Your Position">
+
+     <label for="rate">Daily Rate:</label>
+    <input type="number" id="rate1" placeholder="Your Rate">
+
+    
+        </div>
+        </div>
+        </div>
+
+    
+
+
+  
+<div class="container">
+  <h1>Attendance:</h1>
+            
+            <label for="at1">Day 1</label>
+            <input type="text" id="att1" placeholder="(1 = Present, 0 = Absent)">
+
+            <label for="at2">Day 2</label>
+            <input type="text" id="att2" placeholder="(1 = Present, 0 = Absent)">
+
+             <label for="at3">Day 3</label>
+            <input type="text" id="att3" placeholder="(1 = Present, 0 = Absent)">
+
+            <label for="at4">Day 4</label>
+            <input type="text" id="att4" placeholder="(1 = Present, 0 = Absent)">
+             
+            
+             <label for="at5">Day 5</label>
+            <input type="text" id="att5" placeholder="(1 = Present, 0 = Absent)">
+            
+             <label for="at6">Day 6</label>
+            <input type="text" id="att6" placeholder="(1 = Present, 0 = Absent)">
+            
+             <label for="at7">Day 7</label>
+            <input type="text" id="att7" placeholder="(1 = Present, 0 = Absent)">
+            
+             <label for="at8">Day 8</label>
+            <input type="text" id="att8" placeholder="(1 = Present, 0 = Absent)">
+            
+             <label for="at9">Day 9</label>
+            <input type="text" id="att9" placeholder="(1 = Present, 0 = Absent)">
+            
+             <label for="at10">Day 10</label>
+            <input type="text" id="att10" placeholder="(1 = Present, 0 = Absent)">
+            
+             <label for="at11">Day 11</label>
+            <input type="text" id="att11" placeholder="(1 = Present, 0 = Absent)">
+            
+             <label for="at12">Day 12</label>
+            <input type="text" id="att12" placeholder="(1 = Present, 0 = Absent)">
+
+             <label for="at13">Day 13</label>
+            <input type="text" id="att13" placeholder="(1 = Present, 0 = Absent)">
+
+             <label for="at14">Day 14</label>
+            <input type="text" id="att14" placeholder="(1 = Present, 0 = Absent)">
+
+             <label for="at15">Day 15</label>
+            <input type="text" id="att15" placeholder="(1 = Present, 0 = Absent)">
+            
+            
+            
+            
+            
+            
+            <div> 
+              <div class="container">
+                <button type="button" onclick="calculateattendance()">Compute</button>
+              <h4 id="att">Total days work : </h4>
+              <h4 id="rate">Daily Rate : </h4>
+              <h4 id="gross">Gross Salary : </h4>
+              <h4 id="ss">SSS : </h2>
+              <h4 id="phh">Philhealth: </h4>
+              <h4 id="pi">Pag-IBIG : </h4>
+              <h4 id="td">Total Deductions : </h4>
+              <h2 id="net">Net Salary : </h2>
+              </div>
+             
+
+
+            
+            
+     </div>
+
+    </div>
+    <div id="result">
+      </div>
+      </div>
+
+
+
+    </div>
+
+    </div>
+
+        </div>
+
+<script>
+ function calculateattendance() {
+    const day1 = parseFloat(document.getElementById("att1").value);
+    const day2 = parseFloat(document.getElementById("att2").value);
+    const day3 = parseFloat(document.getElementById("att3").value);
+    const day4 = parseFloat(document.getElementById("att4").value);
+    const day5 = parseFloat(document.getElementById("att5").value);
+    const day6 = parseFloat(document.getElementById("att6").value);
+    const day7 = parseFloat(document.getElementById("att7").value);
+    const day8 = parseFloat(document.getElementById("att8").value);
+    const day9 = parseFloat(document.getElementById("att9").value);
+    const day10 = parseFloat(document.getElementById("att10").value);
+    const day11 = parseFloat(document.getElementById("att11").value);
+    const day12 = parseFloat(document.getElementById("att12").value);
+    const day13 = parseFloat(document.getElementById("att13").value);
+    const day14 = parseFloat(document.getElementById("att14").value);
+    const day15 = parseFloat(document.getElementById("att15").value);
+    const rate = parseFloat(document.getElementById("rate1").value);
+    
+    const att =  (day1 + day2 + day3 + day4 + day5 + day6 + day7 + day8 + day9 + day10 + day11 + day12 + day13 + day14 + day15);
+    const grosss = att * rate;
+    const nt = grosss * 0.05;
+    const philh = grosss * 0.03;
+    const pag = 200;
+    const deduc = nt + philh + pag;
+    const nets =  nt - deduc;
+
+    
+
+    document.getElementById("att").innerText = "Total days work : " + att;
+    document.getElementById("rate").innerText = "Daily Rate : " +  rate;
+    document.getElementById("gross").innerText = "Gross Salary : " + grosss;
+    document.getElementById("net").innerText = "Net Salary : " + nets;
+    document.getElementById("ss").innerText = "SSS : " + nt;
+    document.getElementById("pi").innerText = "Pag-IBIG : " + pag;
+    document.getElementById("td").innerText = "Total Deductions : " + deduc;
+    document.getElementByID("phh").innerText = "Net Salary : " + philh;
+
+    
+  
+
+ }
+
+
+</script>
+</body>
+</html>
+      
+
+
+
+    
